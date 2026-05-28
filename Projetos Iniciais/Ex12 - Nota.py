@@ -1,5 +1,6 @@
 #Verificar o desempenho 
 nota = float(input("Digite a nota do aluno:"))
+
 if nota >=9.0:
     print("Desempenho excelente!")
 elif nota>=7.0:
